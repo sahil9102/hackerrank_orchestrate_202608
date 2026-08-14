@@ -1,0 +1,38 @@
+# Environment / secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pipeline working files
+dataset/output_checkpoint.csv
+
+# Log file (submitted separately as chat transcript)
+# $HOME/hackerrank_orchestrate_august26/log.txt  ← lives outside repo
+
+# Zip artifacts
+*.zip
